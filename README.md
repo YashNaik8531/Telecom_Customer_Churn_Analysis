@@ -57,9 +57,7 @@ Customer churn is expensive: winning a new customer costs far more than keeping 
 - Standardised "No internet service" / "No phone service" values.
 - Created new columns:
   - `Total_Addon_Services`: number of add-on services each customer has (0 to 7)
-  - `Family_Status`: Single / Partner only / Dependents only / Partner + Dependents
-  - `Tenure Band`: 0-12, 13-24, 25-48, 49-72 months
-
+  
 ```python
 addon_cols = ["MultipleLines", "OnlineSecurity", "OnlineBackup",
               "DeviceProtection", "TechSupport", "StreamingTV", "StreamingMovies"]

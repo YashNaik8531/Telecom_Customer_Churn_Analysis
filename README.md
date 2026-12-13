@@ -90,6 +90,7 @@ df["Total_Addon_Services"] = (df[addon_cols] == "Yes").sum(axis=1)
 - Wrote a short report summarising findings and recommendations.
 - Built a presentation in Gamma for non-technical stakeholders.
 
+
 ---
 
 ## Dashboard

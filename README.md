@@ -1,5 +1,3 @@
-# Telecom_Customer_Churn_Analysis
-Data analytics project on customer churning behavior at a telecom company. This project answers why the customers are churning and how the company can reduce the churning rate by applying various insights given through this project.
 # Telecom Customer Churn Analysis
 
 An end-to-end data analytics project that finds **why telecom customers leave** and **how the company can reduce churn**, using Python, PostgreSQL, Power BI and Gamma.
